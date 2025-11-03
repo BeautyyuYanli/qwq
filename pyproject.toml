@@ -1,5 +1,5 @@
 [project]
-name            = "hello-pack"
+name            = "pwq"
 version         = "0.1.0"
 description     = "Default template for PDM package"
 authors         = [{ name = "Yanli", email = "mail@yanli.one" }]
@@ -9,7 +9,7 @@ readme          = "README.md"
 license         = { text = "MIT" }
 
     [project.scripts]
-    hello-pack = "hello_pack.main:cli"
+    pwq = "pwq.main:cli"
 
 [build-system]
 requires      = ["pdm-backend"]
